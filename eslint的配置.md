@@ -2,6 +2,7 @@ Welcome to the vue-cli3 wiki!
 
 eslint的格式自动保存的配置
   1.  package.json的配置
+
       "eslintConfig": { 
            "rules": {
                 "no-console": "off",
