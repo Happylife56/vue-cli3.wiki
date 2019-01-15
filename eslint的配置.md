@@ -3,7 +3,8 @@ Welcome to the vue-cli3 wiki!
 eslint的格式自动保存的配置
   1.  package.json的配置
 
-      "eslintConfig": { 
+     { 
+       "eslintConfig": { 
            "rules": {
                 "no-console": "off",
                  "no-unused-vars": ["error", {
@@ -20,6 +21,7 @@ eslint的格式自动保存的配置
              ]
           },
        }
+     }
 
     2. vscode编辑器的配置
          * 首先下载插件
