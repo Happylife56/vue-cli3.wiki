@@ -38,7 +38,7 @@ eslint的格式自动保存的配置
             "[scss]": {},
             "git.autofetch": true,
             "editor.fontSize": 16, //以像素为单位控制字号
-            // "editor.fontFamily": "monospace",                            //控制字体系列
+            // "editor.fontFamily": "monospace", //控制字体系列
             "git.enableSmartCommit": true, //在没有暂存的更改时提交所有更改
             "explorer.confirmDelete": true, //控制资源管理器是否应在删除文件到废纸篓时进行确认
             "editor.wordWrap": "on", //控制折行方式  off-禁用折行  on-根据视区宽度折行
