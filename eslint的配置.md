@@ -6,6 +6,9 @@ eslint的格式自动保存的配置
       "eslintConfig": { 
            "rules": {
                 "no-console": "off",
+                 "no-unused-vars": ["error", {
+                     "argsIgnorePattern": "commit" //commit不提示为定义
+                 }],
                 "prettier/prettier": [
                  "error",
                 {
