@@ -2,7 +2,6 @@
 
 
 `
-
   module.exports = {
 
     root: true,
@@ -58,7 +57,8 @@
     globals: {
         $: true
     }
-}
+  }
+
 `
 2.vscode配置 eslint + vetur
 `{
