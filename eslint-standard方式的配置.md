@@ -1,7 +1,8 @@
 1.创建.eslintrc.js文件
 
 
-`
+`{
+
   module.exports = {
 
     root: true,
@@ -59,6 +60,7 @@
     }
   }
 
+}
 `
 2.vscode配置 eslint + vetur
 `{
