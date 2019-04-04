@@ -63,7 +63,6 @@
 2.vscode配置 eslint + vetur
 
 
-`
 
     "extensions.ignoreRecommendations": false,
     "files.associations": {
@@ -131,4 +130,3 @@
     "eslint.autoFixOnSave": true
 
 
-`
