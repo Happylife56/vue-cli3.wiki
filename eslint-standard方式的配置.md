@@ -1,7 +1,7 @@
 1.创建.eslintrc.js文件
 
 
-`module.exports = {
+`{module.exports = {
     root: true,
     env: {
         node: true
@@ -55,6 +55,7 @@
     globals: {
         $: true
     }
+}
 }
 `
 2.vscode配置 eslint + vetur
