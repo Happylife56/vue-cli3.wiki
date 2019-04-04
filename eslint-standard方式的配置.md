@@ -63,7 +63,7 @@
 2.vscode配置 eslint + vetur
 
 
-`{
+`
 
     "extensions.ignoreRecommendations": false,
     "files.associations": {
@@ -80,8 +80,10 @@
     "editor.wordWrap": "on", //控制折行方式  off-禁用折行  on-根据视区宽度折行
     // "editor.formatOnType": true, //控制编辑器是否应在键入后自动设置行的格式
     // "workbench.colorTheme": "Visual Studio Dark", //指定工作台中使用的颜色主题
-    "workbench.startupEditor": "newUntitledFile", //打开新页面  welcomePage-打开默认页面  none-不打开
-    "explorer.confirmDragAndDrop": false, //控制在资源管理器内拖放移动文件或文件夹时是否进行确认
+    //打开新页面  welcomePage-打开默认页面  none-不打开
+    "workbench.startupEditor": "newUntitledFile", 
+    //控制在资源管理器内拖放移动文件或文件夹时是否进行确认
+    "explorer.confirmDragAndDrop": false, 
     "window.zoomLevel": 0, //调整窗口的缩放级别。原始大小是 0
     // "gitlens.advanced.messages": {
     //     "suppressCommitHasNoPreviousCommitWarning": false,
@@ -127,6 +129,6 @@
         }
     ],
     "eslint.autoFixOnSave": true
-}
+
 
 `
