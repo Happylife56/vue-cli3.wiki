@@ -3,6 +3,7 @@
 
 `
 module.exports = {
+
     root: true,
     env: {
         node: true
@@ -15,6 +16,7 @@ module.exports = {
         parser: 'babel-eslint'
     },
     rules: {
+
         // ? javascript rules
         // 开发模式允许使用console
         'no-console': process.env.NODE_ENV === 'production' ? 'error' : 'off',
