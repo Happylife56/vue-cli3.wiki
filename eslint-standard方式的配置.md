@@ -94,7 +94,8 @@
     //     "suppressShowKeyBindingsNotice": true
     // },
     "git.confirmSync": false,
-    // "gitlens.historyExplorer.enabled": true, //保存时设置文件的格式。格式化程序必须可用，不能自动保存文件，并且不能关闭编辑器
+    //保存时设置文件的格式。格式化程序必须可用，不能自动保存文件，并且不能关闭编辑器
+    // "gitlens.historyExplorer.enabled": true, 
     "vetur.format.defaultFormatterOptions": {
         "js-beautify-html": {
             "wrap_attributes": "force-expand-multiline" //强制展开多行
