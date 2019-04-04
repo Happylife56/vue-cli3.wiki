@@ -1,7 +1,7 @@
 1.创建.eslintrc.js文件
 
 
-`{module.exports = {
+`module.exports = {
     root: true,
     env: {
         node: true
@@ -14,7 +14,6 @@
         parser: 'babel-eslint'
     },
     rules: {
-
         // ? javascript rules
         // 开发模式允许使用console
         'no-console': process.env.NODE_ENV === 'production' ? 'error' : 'off',
@@ -55,7 +54,6 @@
     globals: {
         $: true
     }
-}
 }
 `
 2.vscode配置 eslint + vetur
