@@ -59,8 +59,12 @@
     }
   }
 `
+
 2.vscode配置 eslint + vetur
+
+
 `{
+
     "extensions.ignoreRecommendations": false,
     "files.associations": {
         "*.vue": "vue",
@@ -122,4 +126,6 @@
         }
     ],
     "eslint.autoFixOnSave": true
-}`
+}
+
+`
