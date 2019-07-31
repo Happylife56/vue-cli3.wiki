@@ -109,6 +109,9 @@
             "sortAttributes": true,
         }
     },
+    "beautify.config": {
+        "brace_style": "collapse,preserve-inline" //解决花括号中换行
+    },
     "vetur.format.defaultFormatter.js": "vscode-typescript", //格式化js代码
     "vetur.format.defaultFormatter.html": "js-beautify-html", //格式化html代码
     "editor.formatOnSave": true,
