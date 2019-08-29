@@ -26,8 +26,8 @@ Welcome to the vue-cli3 wiki!
 
 2. vscode编辑器的配置
    * 首先下载插件
-     1. vetur + eslint 格式化vue文件以及规范vue的格式
-     2. beautify 用于格式化css文件以及scss,less文件
+    * vetur + eslint 格式化vue文件以及规范vue的格式
+    * beautify 用于格式化css文件以及scss,less文件
      
 3. 配置VScode 的setting.json
          
@@ -91,7 +91,7 @@ Welcome to the vue-cli3 wiki!
                     "autoFix": true
                 }
            ],
-           "vsintellicode.modify.editor.suggestSelection": "automaticallyOverrodeDefaultValue"
+           "vsintellicode.modify.editor.suggestSelection": "automaticallyOverrodeDefaultValue" // 设置花括号不换行
        }
      }
 
