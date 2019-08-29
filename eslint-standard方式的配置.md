@@ -1,9 +1,7 @@
 1.创建.eslintrc.js文件
 
-
-
+``` javascript
   module.exports = {
-
     root: true,
     env: {
         node: true
@@ -58,12 +56,12 @@
         $: true
     }
   }
-
+```
 
 2.vscode配置 eslint + vetur
 
-
-
+```javascript
+{
     "extensions.ignoreRecommendations": false,
     "files.associations": {
         "*.vue": "vue",
@@ -132,4 +130,4 @@
     ],
     "eslint.autoFixOnSave": true
 
-
+}
