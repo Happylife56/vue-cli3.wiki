@@ -1,8 +1,8 @@
 Welcome to the vue-cli3 wiki!
 
-eslint的格式自动保存的配置
-  1.  package.json的配置
-
+#### eslint的格式自动保存的配置
+1. package.json的配置
+   ``` json
      { 
        "eslintConfig": { 
            "rules": {
@@ -22,16 +22,16 @@ eslint的格式自动保存的配置
           },
        }
      }
+    ```
 
-    2. vscode编辑器的配置
-         * 首先下载插件
-               1. vetur + eslint 格式化vue文件以及规范vue的格式
-               2. beautify 用于格式化css文件以及scss,less文件
+2. vscode编辑器的配置
+   * 首先下载插件
+     1. vetur + eslint 格式化vue文件以及规范vue的格式
+     2. beautify 用于格式化css文件以及scss,less文件
      
-    
-    3. 配置VScode 的setting.json
+3. 配置VScode 的setting.json
          
-
+   ```json
        {
            "extensions.ignoreRecommendations": false,
            "files.associations": {
@@ -91,9 +91,10 @@ eslint的格式自动保存的配置
                     "autoFix": true
                 }
            ],
+           "vsintellicode.modify.editor.suggestSelection": "automaticallyOverrodeDefaultValue"
        }
 
-
+       ```
 
 
 
