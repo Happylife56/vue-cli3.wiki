@@ -31,7 +31,7 @@ Welcome to the vue-cli3 wiki!
      
 3. 配置VScode 的setting.json
          
-   ```json
+   ```javascript
        {
            "extensions.ignoreRecommendations": false,
            "files.associations": {
@@ -93,8 +93,9 @@ Welcome to the vue-cli3 wiki!
            ],
            "vsintellicode.modify.editor.suggestSelection": "automaticallyOverrodeDefaultValue"
        }
+     }
 
-       ```
+ ```
 
 
 
