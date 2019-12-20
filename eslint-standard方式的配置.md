@@ -82,16 +82,6 @@
     //控制在资源管理器内拖放移动文件或文件夹时是否进行确认
     "explorer.confirmDragAndDrop": false, 
     "window.zoomLevel": 0, //调整窗口的缩放级别。原始大小是 0
-    // "gitlens.advanced.messages": {
-    //     "suppressCommitHasNoPreviousCommitWarning": false,
-    //     "suppressCommitNotFoundWarning": false,
-    //     "suppressFileNotUnderSourceControlWarning": false,
-    //     "suppressGitVersionWarning": false,
-    //     "suppressLineUncommittedWarning": false,
-    //     "suppressNoRepositoryWarning": false,
-    //     "suppressResultsExplorerNotice": false,
-    //     "suppressShowKeyBindingsNotice": true
-    // },
     "git.confirmSync": false,
     //保存时设置文件的格式。格式化程序必须可用，不能自动保存文件，并且不能关闭编辑器
     // "gitlens.historyExplorer.enabled": true, 
