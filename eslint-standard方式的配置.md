@@ -105,6 +105,9 @@
             "singleQuote": true,
             "wrapAttributes": false,
             "sortAttributes": true,
+        },
+         "prettier": {
+            "semi": false, // 去掉自动分号
         }
     },
     "beautify.config": {
