@@ -68,6 +68,7 @@
         "*.wxml": "html",
         "*.wxss": "css"
     },
+    "files.insertFinalNewline": true, //启用后，保存文件时在文件末尾插入一个最终新行
     "[scss]": {},
     "git.autofetch": true,
     "editor.fontSize": 16, //以像素为单位控制字号
