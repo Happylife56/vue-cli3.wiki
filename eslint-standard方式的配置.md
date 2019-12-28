@@ -121,7 +121,10 @@
             "autoFix": true
         }
     ],
-    "eslint.autoFixOnSave": true
+    "eslint.autoFixOnSave": true,
+    // "editor.codeActionsOnSave": {
+    //   "source.fixAll.eslint": true
+    // }
 
 }
 ```
