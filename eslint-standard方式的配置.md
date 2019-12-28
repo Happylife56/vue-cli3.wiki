@@ -122,6 +122,7 @@
         }
     ],
     "eslint.autoFixOnSave": true,
+    // eslint 2.0 以上配置
     // "editor.codeActionsOnSave": {
     //   "source.fixAll.eslint": true
     // }
